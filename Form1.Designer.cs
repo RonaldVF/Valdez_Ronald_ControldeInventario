@@ -280,7 +280,7 @@
             Controls.Add(grpFormulario);
             Margin = new Padding(3, 4, 3, 4);
             Name = "Form1";
-            Text = "frmInventario";
+            Text = "Control de Inventario";
             ((System.ComponentModel.ISupportInitialize)errorProvider1).EndInit();
             grpFormulario.ResumeLayout(false);
             grpFormulario.PerformLayout();
